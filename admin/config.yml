@@ -1,0 +1,66 @@
+# ==========================================================================
+# Decap CMS (formerly Netlify CMS) configuration for JT Trucks
+# ==========================================================================
+# SETUP NOTES (do this once, in your Netlify dashboard, after deploying):
+#   1. Deploy this whole project to Netlify (drag-and-drop the folder, or
+#      connect the GitHub repo).
+#   2. In Netlify: Site settings > Identity > Enable Identity.
+#   3. Under Identity > Registration, set to "Invite only" (recommended).
+#   4. Under Identity > Services, enable "Git Gateway". This lets Decap CMS
+#      commit changes straight to your GitHub repo without a server.
+#   5. Invite yourself as a user under Identity > Invite users.
+#   6. Visit https://YOUR-SITE.netlify.app/admin/ and log in.
+# Once that's done, you can add, edit or delete trucks from the browser —
+# it edits data/trucks.json (and uploads photos into /images) automatically.
+# ==========================================================================
+
+backend:
+  name: git-gateway
+  branch: main # PLACEHOLDER — change if your default branch has a different name
+
+# Where uploaded truck photos are stored and how their path is written into trucks.json
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "trucks"
+    label: "Trucks"
+    description: "Every truck listed on the site for sale or rent. Matches data/trucks.json."
+    files:
+      - name: "trucks"
+        label: "Trucks Inventory"
+        file: "data/trucks.json"
+        format: "json"
+        # Decap needs a field for the whole JSON object; we expose the
+        # human-editable "trucks" list plus keep "_readme" untouched.
+        fields:
+          - { label: "Reference Notes (do not edit)", name: "_readme", widget: "text", required: false }
+          - label: "Trucks"
+            name: "trucks"
+            widget: "list"
+            summary: "{{fields.name}} — {{fields.type}} ({{fields.status}})"
+            fields:
+              - { label: "ID (unique, never reuse)", name: "id", widget: "string" }
+              - { label: "Name / Model", name: "name", widget: "string" }
+              - label: "Listing Type"
+                name: "type"
+                widget: "select"
+                options:
+                  - { label: "For Sale", value: "sale" }
+                  - { label: "For Rent", value: "rent" }
+              - label: "Status"
+                name: "status"
+                widget: "select"
+                options:
+                  - { label: "Available", value: "available" }
+                  - { label: "Rented", value: "rented" }
+                  - { label: "Sold", value: "sold" }
+              - { label: "Price (number only, 0 if using Price Label instead)", name: "price", widget: "number", default: 0 }
+              - { label: "Price Label (what visitors actually see)", name: "priceLabel", widget: "string" }
+              - { label: "Year", name: "year", widget: "number" }
+              - { label: "Capacity (e.g. 30 tonnes, 15-seater)", name: "capacity", widget: "string" }
+              - { label: "Condition (e.g. Foreign Used, New)", name: "condition", widget: "string" }
+              - { label: "Category (e.g. Tipper, Flatbed, Box Truck, Bus)", name: "category", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Specs (short bullet points)", name: "specs", widget: "list", field: { label: "Spec", name: "spec", widget: "string" } }
+              - { label: "Main Photo", name: "image", widget: "image" }

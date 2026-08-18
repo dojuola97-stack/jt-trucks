@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trucks For Sale &amp; Rent — JT Trucks</title>
+<meta name="description" content="Browse every truck on the JT Trucks yard — tractors, dump trucks, flatbeds, box trucks and buses. Filter by sale or rent and inquire directly on WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trucks For Sale & Rent — JT Trucks">
+<meta property="og:description" content="Browse the full yard and inquire directly on WhatsApp.">
+<meta property="og:image" content="https://placehold.co/1200x630/1a1a1a/ff8c1a?text=JT+TRUCKS">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="images/logo-64.png">
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+<link rel="apple-touch-icon" href="images/logo-256.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand"><img src="images/logo-128.png" alt="JT Trucks logo" width="48" height="48"><span class="sr-only">JT Trucks</span></a>
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="trucks.html" aria-current="page">Trucks</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-header page-header-bg" style="--page-header-img: url('../images/open-road.jpg');">
+    <div class="container">
+      <span class="section-eyebrow">The Full Yard</span>
+      <h1>Trucks For Sale &amp; Rent</h1>
+    </div>
+  </div>
+
+  <section style="padding: 3rem 0;">
+    <div class="container">
+      <!-- SEARCH -->
+      <div class="search-bar reveal">
+        <input type="search" id="truck-search" class="search-input" placeholder="Search by name, category, or keyword..." aria-label="Search trucks">
+      </div>
+
+      <!-- TYPE FILTER -->
+      <div class="filter-bar reveal">
+        <button type="button" class="filter-btn active" data-filter="all">All Trucks</button>
+        <button type="button" class="filter-btn" data-filter="sale">For Sale</button>
+        <button type="button" class="filter-btn" data-filter="rent">For Rent</button>
+      </div>
+
+      <!-- CATEGORY FILTER -->
+      <div class="category-filter-bar reveal">
+        <button type="button" class="category-filter-btn active" data-category="all">All Categories</button>
+        <button type="button" class="category-filter-btn" data-category="Sleeper Tractor">Sleeper Tractor</button>
+        <button type="button" class="category-filter-btn" data-category="Flatbed">Flatbed</button>
+        <button type="button" class="category-filter-btn" data-category="Box Truck">Box Truck</button>
+        <button type="button" class="category-filter-btn" data-category="Dump Truck">Dump Truck</button>
+        <button type="button" class="category-filter-btn" data-category="Bus">Bus</button>
+      </div>
+
+      <!-- RESULTS COUNT -->
+      <p class="results-count" id="results-count">Loading inventory...</p>
+
+      <!-- TRUCK GRID -->
+      <div class="truck-grid" id="truck-grid">
+        <!-- JS injects truck cards here -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <div class="footer-brand"><img src="images/logo-64.png" alt="JT Trucks logo" width="40" height="40"><span>JT TRUCKS</span></div>
+      <p class="footer-meta">Truck sales &amp; rental. 1400 Freight Yard Rd, Dallas, TX 75201, USA.</p>
+      <p class="footer-hours"><strong>Mon – Sat:</strong> 8:00 AM – 6:00 PM &nbsp;|&nbsp; <strong>Sun:</strong> Closed</p>
+    </div>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="trucks.html">Trucks</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="truck-modal">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-label="Truck details">
+    <button type="button" class="modal-close" aria-label="Close">&times;</button>
+    <div class="modal-media">
+      <span class="stamp-badge">Available Now</span>
+      <img src="" alt="">
+    </div>
+    <div class="modal-body">
+      <span class="truck-card-type"></span>
+      <h2 class="modal-title"></h2>
+      <p class="modal-price"></p>
+      <p class="modal-desc"></p>
+      <ul class="modal-specs"></ul>
+      <a class="btn btn-primary btn-block modal-wa-btn" href="#" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<div class="contact-bar">
+  <a href="https://wa.me/18000000000" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://t.me/jttrucks_placeholder" target="_blank" rel="noopener">Telegram</a>
+  <a href="mailto:info@jttrucks-placeholder.com">Email</a>
+</div>
+
+<button type="button" class="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

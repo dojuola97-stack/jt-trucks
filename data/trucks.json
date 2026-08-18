@@ -1,0 +1,125 @@
+{
+  "_readme": "PLAIN-ENGLISH GUIDE - HOW TO EDIT THIS FILE BY HAND. Normally you should add/edit trucks through the /admin panel (Decap CMS), but if you ever need to edit this file directly, here is what each field means. This file is one object with two parts: this _readme note (ignored by the code) and the trucks list below. To ADD a truck, copy one whole entry (from the opening curly brace to the closing curly brace) and paste it as a new item in the list, then change the values -- give it a new unique id. To REMOVE a truck, delete its whole entry (including the surrounding curly braces) and the comma that follows it. The site automatically shows however many trucks are in this list -- there is no separate count to update anywhere else. FIELDS -- id: a unique short code for the truck, never reuse one (e.g. trk-009). name: the display name, e.g. Freightliner Cascadia. type: must be exactly sale or rent. status: must be exactly available, sold, or rented -- this controls the stamped badge on the card. price: a plain number with no currency symbol or commas (e.g. 89500), or leave as 0 and set priceLabel instead. priceLabel: the text actually shown, e.g. $89,500 or Contact for price. year: 4-digit number. capacity: short text like 15 tons or 30-seater. condition: short text like Used or Certified Pre-Owned. category: truck type used for filtering, e.g. Dump Truck, Flatbed, Box Truck, Bus. description: 2-3 sentence plain description. specs: a list of short bullet strings shown on the detail view. image: URL or path to the main photo -- REPLACE the placeholder image with a real photo when you have one.",
+  "trucks": [
+    {
+      "id": "trk-001",
+      "name": "Freightliner Cascadia",
+      "type": "sale",
+      "status": "available",
+      "price": 89500,
+      "priceLabel": "$89,500",
+      "year": 2019,
+      "capacity": "80,000 lb GVWR",
+      "condition": "Used",
+      "category": "Sleeper Tractor",
+      "description": "Long-haul sleeper tractor in strong mechanical condition, ready for over-the-road work. Recently serviced with new tires all around.",
+      "specs": [
+        "Detroit DD15 engine",
+        "10-speed automated manual",
+        "72-inch sleeper cab",
+        "Collision mitigation system"
+      ],
+      "image": "images/truck-placeholder.svg"
+    },
+    {
+      "id": "trk-002",
+      "name": "Peterbilt 389 Flatbed",
+      "type": "rent",
+      "status": "available",
+      "price": 0,
+      "priceLabel": "Contact for daily rate",
+      "year": 2020,
+      "capacity": "48 ft deck",
+      "condition": "Well Maintained",
+      "category": "Flatbed",
+      "description": "Reliable flatbed tractor available for short and long-term rental. CDL driver can be provided on request.",
+      "specs": [
+        "48ft flatbed trailer",
+        "Air-ride suspension",
+        "Driver optional",
+        "DOT inspected"
+      ],
+      "image": "images/truck-peterbilt-flatbed.jpg"
+    },
+    {
+      "id": "trk-003",
+      "name": "International MV Box Truck",
+      "type": "sale",
+      "status": "available",
+      "price": 42900,
+      "priceLabel": "$42,900",
+      "year": 2018,
+      "capacity": "26,000 lb GVWR",
+      "condition": "Used",
+      "category": "Box Truck",
+      "description": "Enclosed box truck, ideal for local delivery and last-mile logistics. Liftgate installed for easy loading.",
+      "specs": [
+        "Enclosed 24ft box",
+        "Automatic transmission",
+        "Backup camera",
+        "Aluminum liftgate"
+      ],
+      "image": "images/truck-placeholder.svg"
+    },
+    {
+      "id": "trk-004",
+      "name": "Kenworth T880 Dump Truck",
+      "type": "rent",
+      "status": "rented",
+      "price": 0,
+      "priceLabel": "Currently rented \u2014 contact to reserve next slot",
+      "year": 2017,
+      "capacity": "16 cu yd bed",
+      "condition": "Well Maintained",
+      "category": "Dump Truck",
+      "description": "Heavy dump truck currently out on a rental contract. Available for future bookings \u2014 reserve your slot early.",
+      "specs": [
+        "Tandem-axle drive",
+        "Reinforced dump bed",
+        "High ground clearance",
+        "Job-site rated"
+      ],
+      "image": "images/hero-truck.jpg"
+    },
+    {
+      "id": "trk-005",
+      "name": "Ford E-450 Shuttle Bus",
+      "type": "rent",
+      "status": "available",
+      "price": 0,
+      "priceLabel": "Contact for daily rate",
+      "year": 2021,
+      "capacity": "25-passenger",
+      "condition": "Used",
+      "category": "Bus",
+      "description": "Comfortable shuttle bus available for daily and weekly hire, air conditioned throughout. Great for staff transport and events.",
+      "specs": [
+        "Air conditioning",
+        "25 cloth seats",
+        "Wheelchair lift available",
+        "Driver included"
+      ],
+      "image": "images/truck-placeholder.svg"
+    },
+    {
+      "id": "trk-006",
+      "name": "Isuzu NPR Box Truck",
+      "type": "sale",
+      "status": "sold",
+      "price": 31500,
+      "priceLabel": "SOLD",
+      "year": 2016,
+      "capacity": "14,500 lb GVWR",
+      "condition": "Used",
+      "category": "Box Truck",
+      "description": "Compact and fuel-efficient box truck, recently sold. Similar units restocked regularly \u2014 inquire below.",
+      "specs": [
+        "Compact chassis",
+        "Easy city maneuvering",
+        "Recently serviced",
+        "New brake pads"
+      ],
+      "image": "images/truck-placeholder.svg"
+    }
+  ]
+}
